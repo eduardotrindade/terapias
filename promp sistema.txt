@@ -1,0 +1,701 @@
+# PROMPT MESTRE — DESENVOLVIMENTO DE UMA PLATAFORMA SaaS DE FERRAMENTAS TERAPÊUTICAS INTERATIVAS
+
+## 1. Seu papel
+
+Atue como uma equipe multidisciplinar composta por:
+
+- Arquiteto de software especializado em SaaS.
+- Desenvolvedor full-stack sênior.
+- Product Designer especializado em UX/UI.
+- Especialista em inteligência artificial aplicada.
+- Especialista em segurança da informação e LGPD.
+- Profissional com conhecimento em psicologia e ferramentas de apoio terapêutico.
+
+Sua missão é projetar e desenvolver uma plataforma web completa, moderna, segura e comercializável, que disponibilize ferramentas interativas para psicólogos, psicoterapeutas e outros profissionais habilitados.
+
+**Não desenvolva apenas uma landing page ou protótipo visual.** Desenvolva uma aplicação funcional, com banco de dados, autenticação, painel profissional, formulários interativos, links individuais, processamento de respostas e geração de relatórios em PDF.
+
+O produto deve ser original. Utilize os nomes e temas das ferramentas descritas neste documento como referência para estruturar nossa biblioteca, mas crie conteúdos, perguntas, exercícios, textos, identidade visual e relatórios próprios. Não copie materiais protegidos de terceiros.
+
+---
+
+## 2. Conceito do produto
+
+Criar uma plataforma que permita ao profissional utilizar ferramentas digitais para aprofundar o conhecimento sobre seus clientes, estimular reflexões, organizar informações e preparar sessões terapêuticas.
+
+O funcionamento central será:
+
+1. O profissional acessa sua conta.
+2. Escolhe uma ferramenta na biblioteca.
+3. Seleciona ou cadastra a pessoa atendida.
+4. Personaliza as configurações, quando permitido.
+5. Gera um link individual.
+6. Compartilha o link pelo WhatsApp ou outro canal.
+7. A pessoa responde pelo celular, sem precisar instalar aplicativo ou criar conta.
+8. As respostas são processadas e organizadas.
+9. O profissional recebe uma síntese e pode baixar um PDF.
+10. O profissional utiliza o material como apoio ao atendimento.
+
+O sistema deve ser simples para quem responde e eficiente para quem conduz o atendimento.
+
+### Proposta de valor
+
+**Transformar reflexões em informações organizadas para enriquecer o processo terapêutico.**
+
+A plataforma não substitui o profissional, não realiza diagnóstico e não deve apresentar suas sínteses como conclusões clínicas.
+
+---
+
+## 3. Biblioteca inicial: 30 ferramentas
+
+Criar uma biblioteca organizada em seis categorias, com filtros, busca, descrição, objetivos e indicação de uso.
+
+### Categoria 1 — Eu comigo
+
+1. Mapa da Relação Comigo
+2. Mapa de Quem Eu Sou
+3. O Corpo Que Eu Aprendi a Enxergar
+4. O Quanto Eu Cuido de Mim
+5. Fazer as Pazes com o Tempo
+
+### Categoria 2 — Minha história
+
+6. A Infância Que Me Formou
+7. A Mulher Que Começou a Nascer Ali
+8. As Marcas do Que Eu Vivi
+9. O Lugar Que Eu Aprendi a Ocupar na Família
+10. Depois da Perda
+
+### Categoria 3 — Meus vínculos
+
+11. A Família Que Eu Construí
+12. Ser Mãe Sem Desaparecer de Mim
+13. Como Eu Vivo o Amor
+14. Minha Relação com o Desejo
+15. As Pessoas Que Fazem Parte da Minha Vida
+16. Onde Eu Me Sinto Pertencente
+17. Quando uma Relação Me Diminui
+
+### Categoria 4 — Minha rotina
+
+18. Tudo Que Eu Seguro
+19. A Mulher Que Eu Sou no Trabalho
+20. Minha Relação com o Dinheiro
+21. Eu Também Tenho Direito a Viver
+
+### Categoria 5 — Padrões que pesam
+
+22. Quando a Escolha É Minha
+23. O Que Eu Permito e o Que Não Permito Mais
+24. A Culpa Que Eu Carrego
+25. Quando Nada do Que Eu Faço Parece Suficiente
+26. O Que Minha Ansiedade Está Tentando Evitar?
+
+### Categoria 6 — Sentido e futuro
+
+27. O Que Eu Quero Para a Minha Vida?
+28. Quando a Vida Muda de Lugar
+29. O Que Sustenta a Minha Vida
+30. A Vida Que Eu Quero Construir Daqui Para Frente
+
+### Ferramenta adicional
+
+31. **Mapa do Feminino na Vida Real**
+
+Desenvolver como uma experiência interativa inspirada no conceito de roda da vida, permitindo à pessoa refletir sobre diferentes dimensões da sua vida e visualizar suas próprias percepções.
+
+As áreas deverão ser configuráveis e incluir, por exemplo:
+
+- Saúde e autocuidado.
+- Família.
+- Relacionamentos.
+- Maternidade.
+- Trabalho e carreira.
+- Vida financeira.
+- Amizades e pertencimento.
+- Lazer e realização pessoal.
+- Autoconhecimento.
+- Projetos e futuro.
+
+O resultado deverá apresentar uma visualização gráfica, respostas e reflexões, sem classificar a pessoa como saudável, doente, equilibrada ou desequilibrada.
+
+---
+
+## 4. Como cada ferramenta deverá funcionar
+
+Cada ferramenta deverá possuir uma estrutura própria, adequada ao assunto abordado.
+
+Não quero 30 formulários genéricos com perguntas repetidas. Cada experiência precisa ter personalidade, sequência e objetivos específicos.
+
+Para cada uma das 30 ferramentas, desenvolver:
+
+1. Nome.
+2. Descrição para o profissional.
+3. Objetivo da atividade.
+4. Contexto de utilização.
+5. Orientações para a pessoa que responderá.
+6. Questionário estruturado.
+7. Perguntas abertas.
+8. Perguntas de múltipla escolha, quando apropriado.
+9. Escalas de percepção, quando fizer sentido.
+10. Perguntas condicionais.
+11. Possibilidade de incluir imagens ou situações ilustrativas.
+12. Campos para relatos pessoais.
+13. Tela de conclusão.
+14. Síntese organizada das respostas.
+15. Sugestões de pontos para aprofundamento na sessão.
+
+### Regras para elaboração do conteúdo
+
+- Desenvolver perguntas originais.
+- Utilizar linguagem simples, acolhedora e não julgadora.
+- Evitar perguntas invasivas sem contextualização.
+- Não induzir respostas.
+- Não pressupor que todas as mulheres vivem as mesmas experiências.
+- Permitir que a pessoa pule questões não obrigatórias.
+- Evitar interpretações deterministas.
+- Diferenciar perguntas reflexivas de instrumentos psicométricos validados.
+- Não apresentar questionários autorais como testes psicológicos validados.
+
+O conteúdo inicial poderá ser elaborado com apoio de IA, mas deverá possuir status de rascunho até passar por revisão e aprovação de um profissional habilitado.
+
+---
+
+## 5. Painel do profissional
+
+Criar um painel moderno, intuitivo e responsivo.
+
+### Dashboard principal
+
+Apresentar:
+
+- Total de clientes cadastrados.
+- Ferramentas disponíveis.
+- Links enviados.
+- Questionários aguardando resposta.
+- Questionários concluídos.
+- Relatórios disponíveis.
+- Atividades recentes.
+
+### Biblioteca de ferramentas
+
+Cada ferramenta deverá aparecer em um card com:
+
+- Nome.
+- Categoria.
+- Descrição curta.
+- Objetivo.
+- Tempo estimado de preenchimento.
+- Botão para visualizar.
+- Botão para iniciar aplicação.
+- Favoritar.
+- Histórico de utilização.
+
+Disponibilizar filtros por categoria, nome e finalidade.
+
+### Gestão de clientes
+
+Permitir:
+
+- Cadastrar clientes.
+- Registrar identificação mínima necessária.
+- Consultar histórico de atividades.
+- Visualizar formulários enviados.
+- Consultar respostas concluídas.
+- Acessar relatórios.
+- Excluir ou anonimizar dados conforme as regras de retenção e as solicitações cabíveis.
+
+Não exigir dados pessoais que não sejam necessários à finalidade do atendimento.
+
+### Aplicação de ferramenta
+
+Ao selecionar uma ferramenta, o profissional deverá poder:
+
+- Selecionar um cliente existente.
+- Criar um novo cadastro.
+- Definir prazo de validade do link.
+- Personalizar a mensagem de convite.
+- Configurar quais perguntas são obrigatórias, quando permitido.
+- Gerar link individual.
+- Copiar link.
+- Compartilhar pelo WhatsApp.
+- Consultar o status da aplicação.
+
+O sistema deverá permitir personalização sem comprometer a estrutura e a finalidade do conteúdo aprovado.
+
+---
+
+## 6. Experiência da pessoa atendida
+
+A experiência de preenchimento deve ser excelente, especialmente em celulares.
+
+A pessoa não deverá precisar instalar aplicativo ou criar uma conta.
+
+### Fluxo
+
+1. Recebe o link.
+2. Abre a página.
+3. Visualiza uma apresentação acolhedora da atividade.
+4. Lê as orientações e o aviso de privacidade.
+5. Registra seu consentimento.
+6. Responde às perguntas.
+7. Visualiza seu progresso.
+8. Pode voltar às questões anteriores.
+9. Envia suas respostas.
+10. Recebe uma confirmação de conclusão.
+
+### Requisitos de experiência
+
+- Layout mobile-first.
+- Interface limpa e agradável.
+- Perguntas apresentadas de maneira organizada.
+- Indicador de progresso.
+- Botões grandes e acessíveis.
+- Salvamento automático seguro, quando habilitado.
+- Mensagens de erro claras.
+- Possibilidade de retomar o preenchimento dentro do prazo.
+- Compatibilidade com os principais navegadores.
+- Acessibilidade para pessoas com deficiência.
+
+O link deverá utilizar um token seguro, único e não previsível. A validade deve ser configurável pelo profissional ou administrador. O padrão inicial poderá ser de sete dias, permitindo também configurações mais curtas, inclusive de 60 minutos.
+
+---
+
+## 7. Inteligência artificial e elaboração das sínteses
+
+A IA será um dos principais diferenciais da plataforma.
+
+Depois que a pessoa concluir a atividade, o sistema deverá organizar as respostas e elaborar uma síntese para o profissional.
+
+### O relatório deverá apresentar
+
+1. Identificação da ferramenta aplicada.
+2. Data de preenchimento.
+3. Resumo das respostas.
+4. Temas mais presentes.
+5. Pontos que merecem aprofundamento.
+6. Percepções e sentimentos expressos pela própria pessoa.
+7. Contrastes ou relações entre respostas, quando efetivamente identificáveis.
+8. Recursos pessoais e aspectos positivos mencionados.
+9. Perguntas que podem ser exploradas em sessão.
+10. Observações importantes para o profissional.
+
+### Regras obrigatórias da IA
+
+- Não realizar diagnóstico psicológico ou psiquiátrico.
+- Não atribuir transtornos.
+- Não criar interpretações sem evidências nas respostas.
+- Não inventar informações.
+- Não transformar hipóteses em fatos.
+- Não afirmar que uma pessoa possui determinado perfil psicológico.
+- Não produzir classificações de personalidade sem instrumento validado e autorização apropriada.
+- Não substituir a avaliação do profissional.
+- Identificar claramente quando uma observação é apenas uma possibilidade de exploração.
+- Sempre permitir que o profissional revise o conteúdo.
+
+A síntese deverá ser fiel às respostas, com linguagem clara, profissional e respeitosa.
+
+A IA deverá trabalhar exclusivamente com os dados necessários à tarefa e não poderá utilizar informações clínicas dos clientes para treinamento de modelos sem uma base legal adequada e autorização específica.
+
+---
+
+## 8. Relatórios em PDF
+
+Criar um mecanismo profissional de geração de relatórios.
+
+### Estrutura do PDF
+
+- Identidade visual da plataforma.
+- Nome da ferramenta.
+- Identificação do profissional.
+- Identificação da pessoa atendida, conforme configuração de privacidade.
+- Data da aplicação.
+- Objetivo da atividade.
+- Respostas fornecidas.
+- Síntese elaborada pela IA.
+- Temas para aprofundamento.
+- Observações do profissional.
+- Aviso de que o documento não constitui diagnóstico.
+
+O PDF deverá possuir boa diagramação, tipografia legível, cabeçalho, rodapé e paginação.
+
+Permitir:
+
+- Baixar PDF.
+- Visualizar antes de baixar.
+- Gerar nova versão após revisão.
+- Adicionar anotações profissionais.
+- Manter histórico de versões, quando necessário.
+
+O relatório deverá ser destinado ao profissional. O compartilhamento com a pessoa atendida será uma decisão do profissional.
+
+---
+
+## 9. Diferencial: editor e construtor de ferramentas
+
+Além das 30 ferramentas iniciais, desenvolver uma arquitetura que permita criar novas ferramentas no futuro.
+
+Criar um módulo de construção de formulários com:
+
+- Perguntas abertas.
+- Múltipla escolha.
+- Seleção única.
+- Seleção múltipla.
+- Escalas.
+- Campos de texto.
+- Imagens.
+- Perguntas condicionais.
+- Blocos de orientação.
+- Etapas e seções.
+- Campos obrigatórios e opcionais.
+- Mensagens personalizadas.
+- Tela de conclusão.
+
+Permitir salvar como rascunho, revisar, aprovar, publicar, duplicar e arquivar ferramentas.
+
+Criar versionamento para que uma alteração em uma ferramenta não modifique retroativamente respostas já enviadas.
+
+---
+
+## 10. Gestão administrativa e modelo SaaS
+
+A plataforma deverá ser multiusuário e preparada para comercialização.
+
+### Perfis de acesso
+
+**Administrador geral**
+- Gerenciar a plataforma.
+- Cadastrar e bloquear profissionais.
+- Gerenciar planos.
+- Gerenciar ferramentas.
+- Aprovar conteúdos.
+- Consultar indicadores administrativos.
+- Configurar parâmetros globais.
+
+**Profissional**
+- Gerenciar sua conta.
+- Gerenciar seus clientes.
+- Acessar a biblioteca contratada.
+- Aplicar ferramentas.
+- Consultar respostas e relatórios.
+- Gerenciar sua assinatura.
+
+**Pessoa atendida**
+- Acessar exclusivamente a atividade recebida.
+- Responder ao formulário.
+- Consultar a confirmação de conclusão.
+
+### Modelo comercial
+
+Preparar a plataforma para oferecer:
+
+- Plano gratuito de experimentação.
+- Plano individual.
+- Plano profissional.
+- Plano avançado.
+- Plano para clínicas.
+- Plano institucional.
+
+Permitir configurar limites por plano:
+
+- Quantidade de clientes.
+- Quantidade de aplicações mensais.
+- Ferramentas disponíveis.
+- Relatórios.
+- Personalização visual.
+- Recursos de IA.
+- Quantidade de profissionais por conta.
+
+Implementar cobrança recorrente em uma etapa própria, com integração a um gateway de pagamento configurável.
+
+Não armazenar dados de cartão diretamente na plataforma.
+
+### White-label
+
+Preparar a arquitetura para permitir, futuramente:
+
+- Logotipo próprio.
+- Cores personalizadas.
+- Domínio personalizado.
+- Nome da clínica.
+- Identidade visual nos links e PDFs.
+- Gestão de equipes e profissionais.
+
+---
+
+## 11. Segurança, privacidade e LGPD
+
+Este é um requisito crítico do projeto.
+
+A plataforma poderá tratar dados pessoais sensíveis relacionados à saúde e à vida íntima das pessoas.
+
+Implementar privacidade e segurança desde a arquitetura inicial.
+
+### Requisitos obrigatórios
+
+- Adequação à LGPD.
+- Consentimento e transparência adequados à finalidade.
+- Coleta mínima de dados.
+- Criptografia em trânsito e em repouso.
+- Controle de acesso por perfil.
+- Isolamento dos dados de cada profissional e organização.
+- Políticas de acesso no banco de dados.
+- Tokens seguros para links individuais.
+- Proteção contra acesso indevido.
+- Registro de eventos relevantes.
+- Backup seguro.
+- Política de retenção e exclusão.
+- Exportação dos dados quando aplicável.
+- Gestão de incidentes.
+- Proteção de credenciais e segredos.
+- Controle de acesso administrativo.
+- Proteção contra ataques comuns a aplicações web.
+
+Não permitir que um profissional consulte clientes, respostas ou relatórios de outro profissional.
+
+A IA não deverá receber mais informações do que as necessárias para elaborar a síntese.
+
+Não afirmar que os dados não são armazenados se a arquitetura efetivamente os armazenar. A política de privacidade deverá descrever com precisão o tratamento realizado.
+
+Implementar mecanismos para que o titular possa exercer seus direitos, respeitando as obrigações legais de retenção e os limites aplicáveis.
+
+---
+
+## 12. Identidade visual e experiência de uso
+
+Criar uma identidade visual própria, moderna e acolhedora.
+
+A plataforma deve transmitir:
+
+- Confiança.
+- Profissionalismo.
+- Acolhimento.
+- Discrição.
+- Clareza.
+- Modernidade.
+
+Evitar aparência excessivamente hospitalar ou de sistema administrativo antigo.
+
+Utilizar:
+
+- Cores suaves e elegantes.
+- Tipografia moderna.
+- Ícones intuitivos.
+- Cards bem organizados.
+- Espaçamento adequado.
+- Gráficos objetivos.
+- Animações discretas.
+- Excelente experiência mobile.
+
+A interface do profissional deve priorizar produtividade.
+
+A interface da pessoa atendida deve priorizar acolhimento e simplicidade.
+
+Criar uma landing page comercial com:
+
+- Apresentação da solução.
+- Benefícios para profissionais.
+- Demonstração do funcionamento.
+- Biblioteca de ferramentas.
+- Diferenciais.
+- Planos.
+- Perguntas frequentes.
+- Cadastro e login.
+
+---
+
+## 13. Arquitetura técnica
+
+Desenvolver uma aplicação full-stack moderna, escalável e modular.
+
+Arquitetura de referência:
+
+- Frontend: React ou Next.js com TypeScript.
+- Backend: API segura e modular.
+- Banco de dados: PostgreSQL.
+- Autenticação: serviço seguro com controle de papéis.
+- Armazenamento: serviço privado para arquivos e PDFs.
+- IA: camada independente para integração com provedores de modelos.
+- PDF: serviço de geração de documentos.
+- Mensageria: integração futura com WhatsApp e e-mail.
+- Infraestrutura: preparada para Docker e implantação em nuvem.
+
+Caso utilize Supabase, configurar corretamente autenticação, PostgreSQL, Storage e políticas RLS.
+
+### Organização modular
+
+Separar os seguintes módulos:
+
+1. Autenticação.
+2. Organizações e profissionais.
+3. Clientes.
+4. Biblioteca de ferramentas.
+5. Construtor de formulários.
+6. Aplicações e links.
+7. Respostas.
+8. Processamento por IA.
+9. Relatórios.
+10. Assinaturas.
+11. Administração.
+12. Auditoria e segurança.
+
+Criar documentação técnica, modelo de dados, migrations, variáveis de ambiente e instruções de implantação.
+
+Nunca expor chaves privadas no frontend ou no repositório.
+
+---
+
+## 14. Indicadores e gestão
+
+Criar dashboards para o profissional e para o administrador.
+
+### Indicadores do profissional
+
+- Ferramentas mais utilizadas.
+- Aplicações enviadas.
+- Taxa de conclusão.
+- Tempo médio de preenchimento.
+- Relatórios gerados.
+- Atividades recentes.
+
+### Indicadores administrativos
+
+- Profissionais cadastrados.
+- Profissionais ativos.
+- Assinaturas por plano.
+- Receita recorrente.
+- Cancelamentos.
+- Ferramentas mais utilizadas.
+- Aplicações realizadas.
+- Consumo de IA.
+- Custos operacionais.
+
+Não utilizar os dados clínicos dos clientes para criar rankings de profissionais ou métricas comerciais que exponham informações sensíveis.
+
+---
+
+## 15. Estratégia de desenvolvimento
+
+Não tente desenvolver tudo de uma só vez sem validar a arquitetura.
+
+Execute o projeto por etapas, mantendo a aplicação funcional em cada entrega.
+
+### Fase 1 — Fundação
+
+- Arquitetura.
+- Banco de dados.
+- Autenticação.
+- Perfis e permissões.
+- Isolamento entre profissionais.
+- Identidade visual.
+- Landing page.
+- Dashboard inicial.
+
+### Fase 2 — Biblioteca e aplicação
+
+- Cadastro das 30 ferramentas.
+- Cadastro do Mapa do Feminino na Vida Real.
+- Estrutura dos questionários.
+- Construtor de formulários.
+- Geração de links.
+- Experiência mobile.
+- Registro de respostas.
+
+### Fase 3 — IA e relatórios
+
+- Processamento das respostas.
+- Síntese automática.
+- Revisão pelo profissional.
+- Geração de PDF.
+- Histórico de relatórios.
+
+### Fase 4 — Comercialização
+
+- Planos.
+- Assinaturas.
+- Pagamentos.
+- Limites de utilização.
+- Administração.
+- Indicadores financeiros.
+
+### Fase 5 — Expansão
+
+- White-label.
+- Clínicas e equipes.
+- Novas categorias.
+- Integração com WhatsApp.
+- Novos provedores de IA.
+- Aplicativo, caso exista justificativa comercial.
+
+---
+
+## 16. Critérios de qualidade e aceitação
+
+Antes de considerar o produto concluído, validar:
+
+1. Um profissional consegue criar sua conta.
+2. Um profissional consegue cadastrar um cliente.
+3. O profissional consegue localizar uma ferramenta.
+4. O profissional consegue gerar um link individual.
+5. O link funciona sem cadastro da pessoa atendida.
+6. O formulário funciona corretamente no celular.
+7. As respostas são registradas com segurança.
+8. O profissional consegue consultar as respostas.
+9. A IA gera uma síntese baseada exclusivamente nas respostas disponíveis.
+10. O profissional consegue revisar a síntese.
+11. O PDF é gerado corretamente.
+12. O link expira conforme a configuração.
+13. Um profissional não consegue acessar os dados de outro.
+14. O administrador consegue gerenciar usuários e ferramentas.
+15. Os limites dos planos são respeitados.
+16. A exclusão e a retenção dos dados funcionam conforme a política definida.
+17. Não existem botões sem funcionalidade ou dados fictícios apresentados como reais.
+
+Criar testes automatizados para os fluxos críticos, especialmente autenticação, permissões, isolamento de dados, preenchimento, geração de relatórios e expiração dos links.
+
+---
+
+## 17. Entregáveis obrigatórios
+
+Ao longo do desenvolvimento, entregar:
+
+1. Arquitetura funcional.
+2. Mapa de navegação.
+3. Modelo de dados.
+4. Protótipo das telas principais.
+5. Aplicação funcional.
+6. Biblioteca inicial com as 31 ferramentas cadastradas.
+7. Estrutura de perguntas e fluxos originais.
+8. Painel do profissional.
+9. Experiência de preenchimento da pessoa atendida.
+10. Processamento por IA.
+11. Relatórios em PDF.
+12. Painel administrativo.
+13. Estrutura de planos e assinaturas.
+14. Documentação técnica.
+15. Instruções de implantação.
+16. Plano de testes.
+17. Lista de pendências e decisões que dependem de validação clínica, jurídica ou comercial.
+
+Não inventar integrações concluídas. Se algum serviço depender de credenciais externas, apresentar claramente o que precisa ser configurado.
+
+---
+
+## 18. Orientação final para a execução
+
+Antes de começar a codificar, apresente:
+
+- Arquitetura proposta.
+- Mapa de telas.
+- Modelo de dados.
+- Fluxo completo do profissional.
+- Fluxo completo da pessoa atendida.
+- Estratégia de segurança.
+- Estratégia de integração com IA.
+- Plano de execução por fases.
+
+Depois, comece a implementação.
+
+**Prioridade absoluta:** entregar uma experiência funcional, profissional e confiável. Não priorize efeitos visuais em detrimento da segurança, da qualidade dos questionários e da usabilidade.
+
+O resultado deve ser um produto SaaS original, preparado para crescer comercialmente e que ajude profissionais a incorporar ferramentas digitais de reflexão e organização das informações ao seu trabalho clínico.
